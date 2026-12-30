@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+*.log
+__pycache__/
+*.pyc
+*.zip
