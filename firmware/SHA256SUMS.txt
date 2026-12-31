@@ -1,0 +1,4 @@
+# gzip 压缩包本身
+c73fcc97fe4e754a3d4ccf78f04d91564f2c14bbc6bd65f952d28b9b386905d2  aviation-radar-v0.6.1-app0.bin.gz
+# 解压后得到的应用镜像
+9a147af8cfbb77643e6c52492fada5c571a946d4e3102a666f0c8f6f47b3a706  aviation-radar-v0.6.1-app0.bin
